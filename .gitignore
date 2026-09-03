@@ -1,0 +1,30 @@
+# Build output
+build/
+native/build/
+dist/
+*.autosave
+
+# Generated native output (Slint-era, vestigial)
+native/generated/
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Editor / OS
+.DS_Store
+*.local
+.vscode/
+.idea/
+*.swp
+
+# Qt
+CMakeLists.txt.user
+*.qmlc
+*.jsc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+CMakeCache.txt
+CMakeFiles/

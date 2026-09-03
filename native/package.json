@@ -1,0 +1,14 @@
+{
+  "name": "@ipod/native",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "transpile": "pnpm --filter @ipod/transpiler run",
+    "configure": "cmake -B build -S . -G Ninja",
+    "build": "pnpm transpile && cmake --build build",
+    "dev": "pnpm build && ./build/ipod"
+  },
+  "devDependencies": {
+    "@types/node": "^26.4.1"
+  }
+}

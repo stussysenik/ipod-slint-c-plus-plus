@@ -1,0 +1,15 @@
+{
+  "name": "@ipod/transpiler",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "run": "tsx src/index.ts"
+  },
+  "bin": {
+    "ipod-transpile": "src/index.ts"
+  },
+  "dependencies": {
+    "@ipod/core": "workspace:*"
+  }
+}
